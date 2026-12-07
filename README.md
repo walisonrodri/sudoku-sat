@@ -3,7 +3,7 @@
 Atividade de Lógica para Computação (Prof. Alexandre Arruda). Solver de Sudoku que modela o problema como uma fórmula proposicional em FNC e resolve com o SAT solver Glucose4, da biblioteca `python-sat`.
 
 **Equipe:** *Walison Barbosa Rodrigues - 556454*  
-**Vídeo de apresentação:** *link do vídeo*
+**Vídeo de apresentação:** *https://drive.google.com/file/d/1dHTlzcz5FT27iJcljbTkO5IzrGfNF_vZ/view?usp=sharing*
 
 ## Como executar
 
